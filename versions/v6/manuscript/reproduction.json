@@ -1,0 +1,82 @@
+{
+  "checked_date": "2026-11-13",
+  "tex": {
+    "engine": "Tectonic 0.17.0",
+    "main_source": "note.tex",
+    "pages": 9
+  },
+  "python": "3.13.5",
+  "commands": [
+    "tectonic --untrusted note.tex",
+    "python3 verify.py --data data --output arrays-verification.json",
+    "python3 verify_extended.py > extended-verification.json",
+    "python3 verify_uplift.py > uplift-verification.json"
+  ],
+  "files": {
+    "note.tex": {
+      "bytes": 29334,
+      "sha256": "b423f94b700c747016a2448cb0a847acad6619366e563ab4170567e2ab58a598"
+    },
+    "README.md": {
+      "bytes": 6293,
+      "sha256": "65fbd4d516fb58b9044819541da6cb90ba76068c07bef20dbe99c4d955e0eee1"
+    },
+    "LICENSE.txt": {
+      "bytes": 489,
+      "sha256": "2dc011cc3b96dfa222ed455f87f47714cf53241c96c9ac0e9fdea0f56f7d0075"
+    },
+    "metadata.json": {
+      "bytes": 2888,
+      "sha256": "e8029cc6d29ef85723b8a8468dfa5b311e7ce3f7a426911820059fa22f16ca10"
+    },
+    "verify.py": {
+      "bytes": 9666,
+      "sha256": "3067a222500c1f588180e1a59003b9dfa18b361f8e559873475b16ba407c5bfd"
+    },
+    "verify_extended.py": {
+      "bytes": 8959,
+      "sha256": "77749b730df51a8f51f5ffb82d1e0447afa980733be352ae657555be5886902e"
+    },
+    "verify_uplift.py": {
+      "bytes": 6606,
+      "sha256": "ccef1fbc4c55252c5634694aec84db9f65cfd9da7dbac27ee4b5d28f72f9dcbb"
+    },
+    "arrays-verification.json": {
+      "bytes": 6196,
+      "sha256": "aca13fe9b05498a725f781bcd2f7f1f9018179b6d840b42cdfc3c022c4a65be4"
+    },
+    "extended-verification.json": {
+      "bytes": 3361,
+      "sha256": "7c93cf799881f83a1103b84bd6f16b6ae9124ab3e24d0bcb2a687095baa4aef1"
+    },
+    "uplift-verification.json": {
+      "bytes": 2031,
+      "sha256": "e57b5654aeba2879fd585bcf91a65b4a4a672a796eeff133be782737ecf3c74e"
+    },
+    "data/b209721.txt": {
+      "bytes": 4416,
+      "sha256": "511ec05d36dab7acd6f05528e93ac43f224529a32a98cfc8d1f27763dd4bb020"
+    },
+    "data/b209723.txt": {
+      "bytes": 4419,
+      "sha256": "67c1ee54560cfb5da53a7bdf7b21b4141856fff5321130ba8d1145d9d341305b"
+    },
+    "data/b209727.txt": {
+      "bytes": 15394,
+      "sha256": "46b5cd52763f475afeee6aa61ca177e09fb060c3be92f50c01d56566019ec58b"
+    },
+    "data/product-prefixes.json": {
+      "bytes": 5072,
+      "sha256": "e73182cc4cb326e23d2fd87bf07f049470db3f426d622498e9f6bf4288a89723"
+    }
+  },
+  "pdf": {
+    "bytes": 102611,
+    "sha256": "db104dae8b8f87f5dd91faf1169a188fe05733b0f53e6307351b66ac17256017"
+  },
+  "coverage": {
+    "written_proofs": "Rectangle theorem, full zero and one index sets, U=4 and V=3 index sets, weighted product recurrences, divisor minimum, A338026 successor properties, and corrected A153972 bisection.",
+    "lean_statements": "Three-column recurrence and series identity; five-column parity formulas, recurrence and series identity.",
+    "finite_checks": "Exact ranges and source comparisons are stated in the three verification outputs and README.md."
+  }
+}

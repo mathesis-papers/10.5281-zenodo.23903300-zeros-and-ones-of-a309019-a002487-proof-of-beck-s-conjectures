@@ -1,0 +1,91 @@
+{
+  "archive_bytes": 41094,
+  "archive_sha256": "f14a6f8fa5eb647cf21685296d5b35866b279938444416d02f3621ad7db1648b",
+  "format": "zip",
+  "gap": null,
+  "members": {
+    "versions/v6/manuscript/LICENSE.txt": {
+      "archive_path": "LICENSE.txt",
+      "bytes": 489,
+      "sha256": "2dc011cc3b96dfa222ed455f87f47714cf53241c96c9ac0e9fdea0f56f7d0075"
+    },
+    "versions/v6/manuscript/MANIFEST.json": {
+      "archive_path": "MANIFEST.json",
+      "bytes": 2110,
+      "sha256": "25ad6f92c9314afba667bddb8c21396e4096fe2e51620d7c1cfda1a01945c93d"
+    },
+    "versions/v6/manuscript/README.md": {
+      "archive_path": "README.md",
+      "bytes": 6293,
+      "sha256": "65fbd4d516fb58b9044819541da6cb90ba76068c07bef20dbe99c4d955e0eee1"
+    },
+    "versions/v6/manuscript/arrays-verification.json": {
+      "archive_path": "arrays-verification.json",
+      "bytes": 6196,
+      "sha256": "aca13fe9b05498a725f781bcd2f7f1f9018179b6d840b42cdfc3c022c4a65be4"
+    },
+    "versions/v6/manuscript/data/b209721.txt": {
+      "archive_path": "data/b209721.txt",
+      "bytes": 4416,
+      "sha256": "511ec05d36dab7acd6f05528e93ac43f224529a32a98cfc8d1f27763dd4bb020"
+    },
+    "versions/v6/manuscript/data/b209723.txt": {
+      "archive_path": "data/b209723.txt",
+      "bytes": 4419,
+      "sha256": "67c1ee54560cfb5da53a7bdf7b21b4141856fff5321130ba8d1145d9d341305b"
+    },
+    "versions/v6/manuscript/data/b209727.txt": {
+      "archive_path": "data/b209727.txt",
+      "bytes": 15394,
+      "sha256": "46b5cd52763f475afeee6aa61ca177e09fb060c3be92f50c01d56566019ec58b"
+    },
+    "versions/v6/manuscript/data/product-prefixes.json": {
+      "archive_path": "data/product-prefixes.json",
+      "bytes": 5072,
+      "sha256": "e73182cc4cb326e23d2fd87bf07f049470db3f426d622498e9f6bf4288a89723"
+    },
+    "versions/v6/manuscript/extended-verification.json": {
+      "archive_path": "extended-verification.json",
+      "bytes": 3361,
+      "sha256": "7c93cf799881f83a1103b84bd6f16b6ae9124ab3e24d0bcb2a687095baa4aef1"
+    },
+    "versions/v6/manuscript/metadata.json": {
+      "archive_path": "metadata.json",
+      "bytes": 2888,
+      "sha256": "e8029cc6d29ef85723b8a8468dfa5b311e7ce3f7a426911820059fa22f16ca10"
+    },
+    "versions/v6/manuscript/note.tex": {
+      "archive_path": "note.tex",
+      "bytes": 29334,
+      "sha256": "b423f94b700c747016a2448cb0a847acad6619366e563ab4170567e2ab58a598"
+    },
+    "versions/v6/manuscript/reproduction.json": {
+      "archive_path": "reproduction.json",
+      "bytes": 2944,
+      "sha256": "27b1a1ecf9b65b7d5a5089865084b46f0a65496aebfc53714b592a9a33839e4f"
+    },
+    "versions/v6/manuscript/uplift-verification.json": {
+      "archive_path": "uplift-verification.json",
+      "bytes": 2031,
+      "sha256": "e57b5654aeba2879fd585bcf91a65b4a4a672a796eeff133be782737ecf3c74e"
+    },
+    "versions/v6/manuscript/verify.py": {
+      "archive_path": "verify.py",
+      "bytes": 9666,
+      "sha256": "3067a222500c1f588180e1a59003b9dfa18b361f8e559873475b16ba407c5bfd"
+    },
+    "versions/v6/manuscript/verify_extended.py": {
+      "archive_path": "verify_extended.py",
+      "bytes": 8959,
+      "sha256": "77749b730df51a8f51f5ffb82d1e0447afa980733be352ae657555be5886902e"
+    },
+    "versions/v6/manuscript/verify_uplift.py": {
+      "archive_path": "verify_uplift.py",
+      "bytes": 6606,
+      "sha256": "ccef1fbc4c55252c5634694aec84db9f65cfd9da7dbac27ee4b5d28f72f9dcbb"
+    }
+  },
+  "schema": "mathesis.manuscript-members.v1",
+  "state": "available",
+  "version": 6
+}
