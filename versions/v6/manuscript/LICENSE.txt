@@ -1,0 +1,9 @@
+This note, its original source and the verification programs are licensed
+under Creative Commons Attribution 4.0 International (CC BY 4.0).
+Creators: Haobo Ma and Wenlin Zhang.
+License identifier: cc-by-4.0.
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The numeric OEIS tables are attributed to R. H. Hardin, the OEIS Foundation
+and contributors, and retain the OEIS CC BY-SA 4.0 terms. References and
+links identify third-party materials without relicensing them.

@@ -1,0 +1,193 @@
+{
+  "admissible_squares": 8,
+  "arithmetic": "exact integers",
+  "auxiliary_product_coefficients": [
+    0,
+    512
+  ],
+  "auxiliary_zero_set_indices": [
+    0,
+    16384
+  ],
+  "direct_array_enumerations": [
+    {
+      "columns": 2,
+      "raw_count": 8,
+      "row_gaps": 1
+    },
+    {
+      "columns": 3,
+      "raw_count": 12,
+      "row_gaps": 1
+    },
+    {
+      "columns": 4,
+      "raw_count": 16,
+      "row_gaps": 1
+    },
+    {
+      "columns": 2,
+      "raw_count": 12,
+      "row_gaps": 2
+    },
+    {
+      "columns": 3,
+      "raw_count": 16,
+      "row_gaps": 2
+    },
+    {
+      "columns": 2,
+      "raw_count": 16,
+      "row_gaps": 3
+    }
+  ],
+  "divisor_direct_minimum_indices": [
+    2,
+    16
+  ],
+  "divisor_formula_indices": [
+    2,
+    210
+  ],
+  "exhaustive_row_pair_widths": [
+    2,
+    5
+  ],
+  "graphs": [
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 0,
+      "nonisolated_rows": 6,
+      "stars": 2,
+      "width": 2
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 2,
+      "nonisolated_rows": 10,
+      "stars": 2,
+      "width": 3
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 4,
+      "nonisolated_rows": 14,
+      "stars": 2,
+      "width": 4
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 8,
+      "nonisolated_rows": 22,
+      "stars": 2,
+      "width": 5
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 12,
+      "nonisolated_rows": 30,
+      "stars": 2,
+      "width": 6
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 20,
+      "nonisolated_rows": 46,
+      "stars": 2,
+      "width": 7
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 28,
+      "nonisolated_rows": 62,
+      "stars": 2,
+      "width": 8
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 44,
+      "nonisolated_rows": 94,
+      "stars": 2,
+      "width": 9
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 60,
+      "nonisolated_rows": 126,
+      "stars": 2,
+      "width": 10
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 92,
+      "nonisolated_rows": 190,
+      "stars": 2,
+      "width": 11
+    },
+    {
+      "checked_lengths": [
+        1,
+        210
+      ],
+      "isolated_edges": 124,
+      "nonisolated_rows": 254,
+      "stars": 2,
+      "width": 12
+    }
+  ],
+  "scope": "Finite checks of the local classification, rectangle formula, series coefficients, source data, triangle counts, zero-set formulas and divisor minimality; the all-length statements have written proofs in note.tex.",
+  "source_tables": [
+    {
+      "indices": [
+        1,
+        210
+      ],
+      "sequence": "A209721",
+      "sha256": "511ec05d36dab7acd6f05528e93ac43f224529a32a98cfc8d1f27763dd4bb020"
+    },
+    {
+      "indices": [
+        1,
+        210
+      ],
+      "sequence": "A209723",
+      "sha256": "67c1ee54560cfb5da53a7bdf7b21b4141856fff5321130ba8d1145d9d341305b"
+    }
+  ],
+  "square_assignments": 81,
+  "status": "PASS",
+  "triangle_indices": [
+    3,
+    20
+  ]
+}

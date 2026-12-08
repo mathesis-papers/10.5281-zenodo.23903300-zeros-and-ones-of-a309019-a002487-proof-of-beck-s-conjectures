@@ -1,0 +1,15 @@
+{
+  "id": "hardin-barker-a209723-edge-differences",
+  "revision": 6,
+  "problem_ids": ["hardin-barker-a209721", "hardin-barker-a209723-edge-differences"],
+  "topic": "Beck's March 26, 2022 zero and one index conjectures, rectangular ternary arrays, product recurrences and the A209724 divisor conjecture",
+  "title": "Zeros and ones of A309019 − A002487: proof of Beck's conjectures",
+  "creators": [
+    {"name": "Ma, Haobo", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Zhang, Wenlin", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "For OEIS A209721 and A070875, COMMENTS (George Beck, March 26, 2022), we extend Ma and Zhang (2026) by determining the zero and one indices of A309019 minus Stern's sequence A002487. Its zeros occur exactly at 0, 2^j and 3*2^j, and its ones exactly at 5*2^j and 7*2^j, with j>=0. We specify the shifts needed to turn these indices into positions in Beck's shifted lists, retain the complete rectangular-array proof, and complete the Ryde–Reverter (October 2020) factor-pair argument for A209724. The product recurrences specialize the binary-partition framework of Anders, Dennison, Reznick and Weber (2011). The four-column specialization includes Andrew's (2024) earlier tile argument.",
+  "summary": "For D=A309019-A002487, D(t)>=0, with zeros exactly at 0, 2^j and 3*2^j, and ones exactly at 5*2^j and 7*2^j, j>=0. One-based zero and one positions in L_j=D(j+2) are A209721(n)-2 and A070875(r)-1. The U=4 and V=3 index sets also equal the one set, proving Zabolotskiy's March 26, 2022 observation. The all-width theorem T(n,k)=b(n)+b(k)-2 is attributed to Ma–Zhang (2026), after Andrew's four-column outline (2024). The A209724 divisor proof completes Ryde's October 15–16, 2020 factor-pair strategy with Reverter i Bigas, following Reverter's A338026 observations. The same argument proves the maximum branch infinite, increasing and composite, excludes later powers of two, characterizes integer predecessors, and identifies 6 as the unique stationary value. The unsigned coefficient recurrences specialize Anders, Dennison, Reznick and Weber (arXiv v1, February 25, 2011), equations (1.4), (1.6), (1.8); Gutkovskiy's 2019 entries already state all four specialized recurrences. No priority is claimed. The corrected bisection is A153972(r)=A209724(2*r-1), r>=1; the shifted source formula gives 10 versus 8 at n=1. The two pinned Lean result declarations cover the three-column recurrence and series identity, and the five-column parity, recurrence and series identity. The other statements have written proofs and the accompanying finite checks.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/074df09ddbbef1843ddb383577bfaa827f753e36/D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209721EdgeDifferences.lean"
+}

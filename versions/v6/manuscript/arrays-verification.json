@@ -1,0 +1,367 @@
+{
+  "status": "all_checks_passed",
+  "tile_cases_examined": 81,
+  "valid_tiles": [
+    [
+      0,
+      1,
+      2,
+      0
+    ],
+    [
+      0,
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      0,
+      2
+    ]
+  ],
+  "row_graphs": [
+    {
+      "width": 2,
+      "active_vertices": 6,
+      "directed_edges": 8,
+      "component_counts": {
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": true
+    },
+    {
+      "width": 3,
+      "active_vertices": 10,
+      "directed_edges": 12,
+      "component_counts": {
+        "2": 2,
+        "3": 2
+      },
+      "walk_lengths_checked": 210,
+      "direct_row_pair_check": true
+    },
+    {
+      "width": 4,
+      "active_vertices": 14,
+      "directed_edges": 16,
+      "component_counts": {
+        "2": 4,
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": true
+    },
+    {
+      "width": 5,
+      "active_vertices": 22,
+      "directed_edges": 24,
+      "component_counts": {
+        "2": 8,
+        "3": 2
+      },
+      "walk_lengths_checked": 210,
+      "direct_row_pair_check": true
+    },
+    {
+      "width": 6,
+      "active_vertices": 30,
+      "directed_edges": 32,
+      "component_counts": {
+        "2": 12,
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": true
+    },
+    {
+      "width": 7,
+      "active_vertices": 46,
+      "directed_edges": 48,
+      "component_counts": {
+        "2": 20,
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": false
+    },
+    {
+      "width": 8,
+      "active_vertices": 62,
+      "directed_edges": 64,
+      "component_counts": {
+        "2": 28,
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": false
+    },
+    {
+      "width": 9,
+      "active_vertices": 94,
+      "directed_edges": 96,
+      "component_counts": {
+        "2": 44,
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": false
+    },
+    {
+      "width": 10,
+      "active_vertices": 126,
+      "directed_edges": 128,
+      "component_counts": {
+        "2": 60,
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": false
+    },
+    {
+      "width": 11,
+      "active_vertices": 190,
+      "directed_edges": 192,
+      "component_counts": {
+        "2": 92,
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": false
+    },
+    {
+      "width": 12,
+      "active_vertices": 254,
+      "directed_edges": 256,
+      "component_counts": {
+        "2": 124,
+        "3": 2
+      },
+      "walk_lengths_checked": 60,
+      "direct_row_pair_check": false
+    }
+  ],
+  "direct_array_checks": [
+    {
+      "height": 2,
+      "width": 2,
+      "arrays_examined": 81,
+      "valid_arrays": 8
+    },
+    {
+      "height": 2,
+      "width": 3,
+      "arrays_examined": 729,
+      "valid_arrays": 12
+    },
+    {
+      "height": 3,
+      "width": 2,
+      "arrays_examined": 729,
+      "valid_arrays": 12
+    },
+    {
+      "height": 3,
+      "width": 3,
+      "arrays_examined": 19683,
+      "valid_arrays": 16
+    },
+    {
+      "height": 2,
+      "width": 4,
+      "arrays_examined": 6561,
+      "valid_arrays": 16
+    },
+    {
+      "height": 4,
+      "width": 2,
+      "arrays_examined": 6561,
+      "valid_arrays": 16
+    },
+    {
+      "height": 3,
+      "width": 4,
+      "arrays_examined": 531441,
+      "valid_arrays": 20
+    }
+  ],
+  "primary_prefix": [
+    6,
+    7,
+    8,
+    10,
+    12,
+    16,
+    20,
+    28,
+    36,
+    52,
+    68,
+    100
+  ],
+  "oeis_comparisons": {
+    "A209723_bfile_terms": 210,
+    "A209727_bfile_terms": 1512
+  },
+  "corollary_checks": {
+    "beck_first_indices": [
+      1,
+      210
+    ],
+    "peterson_recurrence_indices": [
+      3,
+      210
+    ],
+    "diagonal_indices": [
+      1,
+      210
+    ],
+    "triangle_checks": [
+      {
+        "index": 3,
+        "sides": [
+          4,
+          3
+        ],
+        "integer_triangles": 5
+      },
+      {
+        "index": 4,
+        "sides": [
+          5,
+          4
+        ],
+        "integer_triangles": 7
+      },
+      {
+        "index": 5,
+        "sides": [
+          7,
+          5
+        ],
+        "integer_triangles": 9
+      },
+      {
+        "index": 6,
+        "sides": [
+          9,
+          7
+        ],
+        "integer_triangles": 13
+      },
+      {
+        "index": 7,
+        "sides": [
+          13,
+          9
+        ],
+        "integer_triangles": 17
+      },
+      {
+        "index": 8,
+        "sides": [
+          17,
+          13
+        ],
+        "integer_triangles": 25
+      },
+      {
+        "index": 9,
+        "sides": [
+          25,
+          17
+        ],
+        "integer_triangles": 33
+      },
+      {
+        "index": 10,
+        "sides": [
+          33,
+          25
+        ],
+        "integer_triangles": 49
+      },
+      {
+        "index": 11,
+        "sides": [
+          49,
+          33
+        ],
+        "integer_triangles": 65
+      },
+      {
+        "index": 12,
+        "sides": [
+          65,
+          49
+        ],
+        "integer_triangles": 97
+      },
+      {
+        "index": 13,
+        "sides": [
+          97,
+          65
+        ],
+        "integer_triangles": 129
+      },
+      {
+        "index": 14,
+        "sides": [
+          129,
+          97
+        ],
+        "integer_triangles": 193
+      },
+      {
+        "index": 15,
+        "sides": [
+          193,
+          129
+        ],
+        "integer_triangles": 257
+      },
+      {
+        "index": 16,
+        "sides": [
+          257,
+          193
+        ],
+        "integer_triangles": 385
+      }
+    ]
+  },
+  "proof_scope": "Finite checks of tiles, graph components, walks, arrays, and corollary identities. The all-dimension results have written proofs in note.tex; the linked Lean declaration covers the five-column specialization."
+}
