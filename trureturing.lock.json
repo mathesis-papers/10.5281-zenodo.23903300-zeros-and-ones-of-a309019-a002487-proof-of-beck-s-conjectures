@@ -2,8 +2,8 @@
   "schema": "trureturing-books.lock.v1",
   "repo": "the-omega-institute/trureturing",
   "branch": "dev",
-  "commit": "8a24ea4e79de962725aab9d9b49cc605fcc211d8",
-  "pinned_at": "2026-11-08T12:32:04Z",
+  "commit": "ec2cf72c2e3b62878e7c7ae4af47deb53d0502ef",
+  "pinned_at": "2026-12-29T06:47:56Z",
   "declarations": {
     "D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209723EdgeDifferences.result": {
       "module": "D5/S3/Combinatorics/Graph/Pressure/HardinBarkerA209723EdgeDifferences",
